@@ -1,1 +1,1 @@
-Welcome to the SaaS wiki!
+Welcome to our [SaaS wiki](https://github.com/jlchereau/SaaS/wiki)!
