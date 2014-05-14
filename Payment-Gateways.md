@@ -1,0 +1,2 @@
+- [Paypal](http://dev.paypal.com)
+- [Braintree](https://www.braintreepayments.com/)
