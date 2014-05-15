@@ -12,3 +12,6 @@
 
 ##Status Pages
 - [StatusPage](https://www.statuspage.io/)
+- [Uptime.ly](http://www.uptime.ly/)
+- https://status.io/
+- https://statushub.io/
