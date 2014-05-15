@@ -3,11 +3,12 @@
 
 ##Health Monitoring
 - [Alertra](http://www.alertra.com/)
-- http://api.monitis.com/api/api.html
-- https://www.site24x7.com/?utm_expid=493757-1.ViiUEHvKTZShQk01BmIN8A.0
+- [Monitis](http://api.monitis.com/api/api.html)
+- [Site 24x7](https://www.site24x7.com)
 
 ##Security Monitoring
-- McAfee Secure
+- [McAfee Secure](https://www.mcafeesecure.com/)
+- [Trust Guard](http://www.trust-guard.com/)
 
 ##Status Pages
-- https://www.statuspage.io/
+- [StatusPage](https://www.statuspage.io/)
