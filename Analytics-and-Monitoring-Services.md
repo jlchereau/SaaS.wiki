@@ -5,6 +5,7 @@
 - [Alertra](http://www.alertra.com/)
 - [Monitis](http://api.monitis.com/api/api.html)
 - [Site 24x7](https://www.site24x7.com)
+- [Strongloop](http://strongloop.com/)
 
 ##Security Monitoring
 - [McAfee Secure](https://www.mcafeesecure.com/)
