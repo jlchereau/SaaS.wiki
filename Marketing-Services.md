@@ -13,6 +13,7 @@
 
 ##Email Marketing
 - [MailChimp](http://mailchimp.com/)
+- [Retain](http://retain.cc)
 
 ##Social Network Marketing
 - [HootSuite](https://hootsuite.com)
