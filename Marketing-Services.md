@@ -8,13 +8,20 @@
 
 ##Transactional Email
 - [Comparison](https://www.ventureharbour.com/transactional-email-service-best-mandrill-vs-sendgrid-vs-mailjet/)
-- [Sendgrid](http://sendgrid.com/)
 - [Mandrill](https://mandrill.com/)
+- [Sendgrid](http://sendgrid.com/)
 
 ##Email Marketing
 - [MailChimp](http://mailchimp.com/)
+- [Mailjet](https://www.mailjet.com/)
 - [Retain](http://retain.cc)
 
 ##Social Network Marketing
-- [HootSuite](https://hootsuite.com)
+- [Audiense, formerly SocialBro](https://www.audiense.com/)
+- [HootSuite](https://hootsuite.com/)
+- [SalesForce Social Studio, formerly Radian 6](https://www.salesforce.com/marketing-cloud/features/social-media-marketing/)
+- [SproutSocial](http://sproutsocial.com/)
+
+##Other
+- [Feedly](https://feedly.com)
 
