@@ -18,10 +18,12 @@
 
 ##Social Network Marketing
 - [Audiense, formerly SocialBro](https://www.audiense.com/)
+- [Buffer](https://buffer.com/)
 - [HootSuite](https://hootsuite.com/)
 - [SalesForce Social Studio, formerly Radian 6](https://www.salesforce.com/marketing-cloud/features/social-media-marketing/)
 - [SproutSocial](http://sproutsocial.com/)
 
 ##Other
 - [Feedly](https://feedly.com)
+- [HemingwayApp](http://www.hemingwayapp.com/)
 
