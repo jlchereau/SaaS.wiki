@@ -24,6 +24,7 @@
 - [SproutSocial](http://sproutsocial.com/)
 
 ##Other
+- [BuzzSumo](http://buzzsumo.com/)
 - [Feedly](https://feedly.com)
 - [HemingwayApp](http://www.hemingwayapp.com/)
 - [Klout](https://klout.com/)
