@@ -1,6 +1,7 @@
 ##Blogs
 - [Ghost](https://ghost.org/)
 - [Jekyll](http://jekyllrb.com/) and [Octopress](http://octopress.org/)
+- [Medium](https://medium.com)
 
 ##CRM
 - [Nimble](http://www.nimble.com/)
