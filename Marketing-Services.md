@@ -26,4 +26,5 @@
 ##Other
 - [Feedly](https://feedly.com)
 - [HemingwayApp](http://www.hemingwayapp.com/)
-
+- [Klout](https://klout.com/)
+- [MentionMapp](http://www.mentionmapp.com/)
